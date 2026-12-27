@@ -17,13 +17,17 @@ next time you open the app. You can turn that off in Settings.
 
 ## What it does
 
-- Shows one card per model, with a colour 3D preview, and lets you turn any model round in 3D.
-- Search, favourites, "printed" ticks, tags, notes and categories.
-- A "Print Next" list for what you want to print soon.
+- Shows one card per model, with a colour 3D preview. Rest the mouse on a card and the model turns round; click it to spin it yourself.
+- Search, favourites, "printed" ticks, tags, notes and categories, and a "Print Next" list for what you want to print soon.
+- A pack (one folder of separate models) gets a card for each model, and a model with lots of files can be opened out to see every file large.
 - Each model's size in millimetres, with a warning if it's too big for your printer.
-- Print time and filament for projects you've already sliced in Bambu Studio or Orca.
-- Opens models in Bambu Studio or Snapmaker Orca, or drag a model straight into your slicer.
-- Unpacks downloaded .zip, .7z and .rar files and tidies their names.
+- For 3MF projects: how many filaments a model needs, flagged if that's more than your printer can load, and, once it's sliced, the print time and weight on its card.
+- For MakerWorld downloads: who designed it, the licence, and a button to find it on MakerWorld again.
+- Instructions that come with a model (PDFs, readme files) are listed with its files.
+- Opens models in Bambu Studio, OrcaSlicer, Snapmaker Orca or PrusaSlicer, whichever you have, or drag a model straight into your slicer.
+- Unpacks downloaded .zip, .7z and .rar files, tidies their names and stands new models upright.
+- Shows your MyMiniFactory and Cults3D purchases next to the models on your PC.
+- Optional, with your own Claude API key: tag ideas from each model's picture, a category suggestion, and the best view chosen for you.
 - Can keep a copy of your library on Google Drive.
 
 This page only holds the finished app. `latest.json` is the small file the app reads to see whether it's out of date.
