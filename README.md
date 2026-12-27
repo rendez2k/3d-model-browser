@@ -30,4 +30,8 @@ next time you open the app. You can turn that off in Settings.
 - Optional, with your own Claude API key: tag ideas from each model's picture, a category suggestion, and the best view chosen for you.
 - Can keep a copy of your library on Google Drive.
 
+If it's saved you some time and you'd like to say thanks:
+
+<a href="https://ko-fi.com/robinedwards8098"><img src="coffee.svg" width="160" height="32" alt="Buy me a coffee"></a>
+
 This page only holds the finished app. `latest.json` is the small file the app reads to see whether it's out of date.

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="32" viewBox="0 0 160 32" role="img" aria-label="Buy me a coffee">
+  <title>Buy me a coffee</title>
+  <rect x=".5" y=".5" width="159" height="31" rx="15.5" fill="#1f1f22" stroke="#48484e"/>
+  <g transform="translate(11.5 6) scale(.82)" fill="none" stroke="#e8e8ed" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8.3 2.4c-.9 1 .9 1.8 0 3" opacity=".7"/>
+    <path d="M12.2 2.4c-.9 1 .9 1.8 0 3" opacity=".7"/>
+    <path d="M4.2 8.6h12.1v4.6a5.6 5.6 0 0 1-5.6 5.6h-.9a5.6 5.6 0 0 1-5.6-5.6z"/>
+    <path d="M16.3 9.9h1.3a2.6 2.6 0 0 1 0 5.2h-1.6"/>
+    <path d="M5.4 21.6h9.7"/>
+    <path stroke="none" fill="#ff375f" d="M10.25 16.2c-.25 0-2.75-1.7-2.75-3.45a1.45 1.45 0 0 1 2.75-.7 1.45 1.45 0 0 1 2.75.7c0 1.75-2.5 3.45-2.75 3.45z"/>
+  </g>
+  <text x="39" y="20.6" fill="#f2f2f7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" textLength="107" lengthAdjust="spacingAndGlyphs">Buy me a coffee</text>
+</svg>
