@@ -1,8 +1,8 @@
 {
-  "version": "3.63",
-  "url": "https://raw.githubusercontent.com/rendez2k/3d-model-browser/3372b64e84139c75cb49d3a1ffa76db7263dcfd4/3D%20Model%20Browser.exe",
-  "sha256": "f6e8d7b2e8fbd9f0fe5562173cf127516108893dbe49a5cfc2965796997d356f",
-  "size": 2764800,
-  "notes": "- Hold the mouse still on a card for a moment and its model turns round slowly, so you can see the back without opening it. Move off and the picture comes back. (There's a switch for it in Settings, under Previews.)\n- A sliced project now shows how long it takes to print, and what it weighs, on its card.\n- Models downloaded from MakerWorld say who designed them and under what licence, with the designer's description and a button to find the model on MakerWorld again. Searching for a designer's name finds their models.\n- Instructions that come with a model (PDFs, readme and other text or Word files) are listed with its files. Click a text file to read it in the app; double-click anything else to open it.\n- The Open buttons now follow the slicers on your PC: OrcaSlicer and PrusaSlicer are offered as well as Bambu Studio and Snapmaker Orca, if you have them.",
+  "version": "3.66",
+  "url": "https://raw.githubusercontent.com/rendez2k/3d-model-browser/dc15285beea9ffe4c8d7b2f1d1388634124aa58b/3D%20Model%20Browser.exe",
+  "sha256": "b76dd2a7ac1c52d2b44fe7e395027f2efda8ef05d88363cbc33134d4f802c1e5",
+  "size": 2768384,
+  "notes": "- There's now a small \"Buy me a coffee\" badge at the bottom of the sidebar, and in Settings under This App. It opens my Ko-fi page in your browser, if you'd like to say thanks. Entirely optional.",
   "page": "https://github.com/rendez2k/3d-model-browser#readme"
 }
