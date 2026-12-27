@@ -1,8 +1,8 @@
 {
-  "version": "3.59",
-  "url": "https://raw.githubusercontent.com/rendez2k/3d-model-browser/791f30e551075990e08d07bd0bb420a6b9b091aa/3D%20Model%20Browser.exe",
-  "sha256": "72edbe4d2cc8e850faaff97ca06105ad5290a007ac3bd4f989f739bcb4ed9d00",
-  "size": 2730496,
-  "notes": "- A model with lots of files can now be opened out: click the \"17 files\" badge on its card, or Open the Folder next to Files in the panel on the right. Every file is shown large, with its whole name and the folder it's in, where the cards were. Esc or Back puts the cards back.\n- In there, a click shows a file in the 3D view beside it, the arrow keys move from file to file, and double-click, drag and right-click work as they do on the small pictures.\n- Projects (3MF files from Bambu Studio, Orca or MakerWorld) now show how many filaments they need: coloured dots and a number on the card, and a line under the 3D view.\n- For a project with several plates it's the most any one plate needs, since each plate is a print of its own, with the total alongside.\n- If that's more than your printer can load at once, it's flagged in amber. Each printer is taken to hold 4: change that in Settings, under Your Printers.\n- A new Multicolour row in the sidebar lists everything that needs more than one filament.\n- STL and OBJ files don't say what colours they're meant for, so those show nothing.\n- The first time, the app counts through your projects in the background. The line at the bottom says how many are left.",
+  "version": "3.63",
+  "url": "https://raw.githubusercontent.com/rendez2k/3d-model-browser/3372b64e84139c75cb49d3a1ffa76db7263dcfd4/3D%20Model%20Browser.exe",
+  "sha256": "f6e8d7b2e8fbd9f0fe5562173cf127516108893dbe49a5cfc2965796997d356f",
+  "size": 2764800,
+  "notes": "- Hold the mouse still on a card for a moment and its model turns round slowly, so you can see the back without opening it. Move off and the picture comes back. (There's a switch for it in Settings, under Previews.)\n- A sliced project now shows how long it takes to print, and what it weighs, on its card.\n- Models downloaded from MakerWorld say who designed them and under what licence, with the designer's description and a button to find the model on MakerWorld again. Searching for a designer's name finds their models.\n- Instructions that come with a model (PDFs, readme and other text or Word files) are listed with its files. Click a text file to read it in the app; double-click anything else to open it.\n- The Open buttons now follow the slicers on your PC: OrcaSlicer and PrusaSlicer are offered as well as Bambu Studio and Snapmaker Orca, if you have them.",
   "page": "https://github.com/rendez2k/3d-model-browser#readme"
 }
