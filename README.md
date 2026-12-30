@@ -7,7 +7,7 @@ A Windows app that turns a folder of 3D-printing models (STL, 3MF and OBJ) into 
 ## Getting started
 
 1. Download the file above and put it wherever you like (the Desktop is fine).
-2. Open it, and choose the folder your models are in.
+2. Open it, and choose the folder your models are in. (You can change it later: Settings, This App, "Your models folder".)
 
 It needs Windows 10 or 11 and nothing else: there's nothing to install. The first time you open it, Windows may
 say it doesn't recognise the app. Choose **More info**, then **Run anyway**.
