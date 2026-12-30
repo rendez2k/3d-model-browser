@@ -1,8 +1,8 @@
 {
-  "version": "3.66",
-  "url": "https://raw.githubusercontent.com/rendez2k/3d-model-browser/dc15285beea9ffe4c8d7b2f1d1388634124aa58b/3D%20Model%20Browser.exe",
-  "sha256": "b76dd2a7ac1c52d2b44fe7e395027f2efda8ef05d88363cbc33134d4f802c1e5",
-  "size": 2768384,
-  "notes": "- There's now a small \"Buy me a coffee\" badge at the bottom of the sidebar, and in Settings under This App. It opens my Ko-fi page in your browser, if you'd like to say thanks. Entirely optional.",
+  "version": "3.73",
+  "url": "https://raw.githubusercontent.com/rendez2k/3d-model-browser/13dd6f28700e6edfd76ffa3c93cc23a0f3d11e57/3D%20Model%20Browser.exe",
+  "sha256": "02a3192272e76767dcd0e7b221905a32455368d00cb6297c6366b47afca70e35",
+  "size": 2782720,
+  "notes": "- You can now change the folder the app looks in: Settings, This App, \"Your models folder\", Change. Pick the folder and the app closes and opens again on it.\n- If the folder it's looking in has no models, the app says so and offers to choose another one there and then.\n- Favourites, tags and notes are kept with each folder, so going back to the old folder brings them back.\n- The app won't take a whole drive or one of Windows' own folders, and it checks with you before taking a catch-all folder like Downloads or the Desktop, because it unpacks the zips it finds in its folder.\n- If Google Drive is connected, a new folder isn't copied to Drive until you press Sync and say so.",
   "page": "https://github.com/rendez2k/3d-model-browser#readme"
 }
